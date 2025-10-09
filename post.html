@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Post</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-post">
+  <header class="nav">
+    <a href="index.html" class="brand">← Back</a>
+  </header>
+
+  <main class="container">
+    <article id="post-detail" class="card"></article>
+
+    <section class="comments card">
+      <h3>Comments</h3>
+      <div id="comment-list"></div>
+
+      <form id="comment-form">
+        <input type="text" id="comment-user" placeholder="Your name" required>
+        <textarea id="comment-text" placeholder="Write a comment..." required></textarea>
+        <button type="submit" class="btn">Add Comment</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>© 2025 My Blog</footer>
+  <script src="script.js"></script>
+</body>
+</html>
